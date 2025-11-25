@@ -30,6 +30,7 @@ const serverlessConfiguration: AWS = {
   package: { individually: true },
   custom: {
     customDomain: {
+      basepath: "",
       domainName: "weather.srisankar.online",
       certificateName: "weather.srisankar.online",
       createRoute53Record: true,

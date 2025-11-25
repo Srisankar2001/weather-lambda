@@ -17,7 +17,7 @@ const weather = async (event) => {
     });
   } catch (error) {
     return failResponse({
-      message: "City Not Found",
+      message: `${city} - City Not Found`,
     });
   }
 };
